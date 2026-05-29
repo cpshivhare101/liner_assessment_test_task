@@ -1,0 +1,46 @@
+:root {
+  --bg-dark: #050608;
+  --bg-dark-2: #0a0c10;
+  --bg-card: #0c1419;
+  --bg-card-teal: #0a161c;
+  --bg-light: #eef2f6;
+  --bg-light-2: #f4f7fa;
+  --bg-white: #ffffff;
+
+  --text-white: #ffffff;
+  --text-muted: #9ca3af;
+  --text-dim: #6b7280;
+  --text-dark: #0f172a;
+  --text-body: #4b5563;
+
+  --accent: #00b4ff;
+  --accent-link: #00a8ff;
+  --purple: #7c3aed;
+  --purple-dark: #5b21b6;
+
+  --gradient-btn: linear-gradient(90deg, #2b7fff 0%, #8b5cf6 100%);
+  --gradient-logo: linear-gradient(180deg, #38bdf8 0%, #2563eb 55%, #1d4ed8 100%);
+  --gradient-glow: radial-gradient(
+    ellipse 70% 60% at 75% 45%,
+    rgba(99, 102, 241, 0.45) 0%,
+    rgba(59, 130, 246, 0.2) 40%,
+    transparent 70%
+  );
+
+  --nav-bg: rgba(28, 28, 32, 0.75);
+  --nav-border: rgba(255, 255, 255, 0.12);
+  --glass-bg: rgba(20, 24, 32, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.1);
+
+  --font: 'Inter', system-ui, sans-serif;
+  --page-width: 85%;
+  --pad: 1.5rem;
+  --nav-h: 56px;
+  --radius-pill: 999px;
+  --radius-lg: 20px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 0.25s var(--ease);
+}

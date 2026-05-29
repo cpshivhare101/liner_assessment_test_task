@@ -1,0 +1,97 @@
+.footer {
+  background: var(--bg-dark);
+  padding: 5rem 0 2rem;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 2fr;
+  gap: 4rem;
+  padding-bottom: 4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.logoBig {
+  font-size: clamp(18rem, 25vw, 20rem);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  background: var(--gradient-logo);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 1.5rem;
+}
+
+.col h3 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-white);
+  margin-bottom: 1rem;
+}
+
+.col p,
+.col a {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.col p {
+  margin-bottom: 0;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  transition: color var(--transition);
+}
+
+.links a:hover {
+  color: var(--text-white);
+}
+
+.arrow {
+  color: var(--accent-link);
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  font-weight: 1000;
+  line-height: 1;
+}
+
+.copyright {
+  text-align: center;
+  font-size: 0.6875rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+  padding-top: 2rem;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .top {
+    grid-template-columns: 1fr;
+  }
+
+  .logoBig {
+    text-align: center;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

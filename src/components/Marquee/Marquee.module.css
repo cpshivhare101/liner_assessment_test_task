@@ -1,0 +1,77 @@
+.track {
+  overflow: hidden;
+  width: 100%;
+  border-block: 1px solid rgba(0, 0, 0, 0.06);
+  position: relative;
+  white-space: nowrap;
+}
+
+.light {
+  background: var(--bg-white);
+  color: var(--text-dark);
+}
+
+.dark {
+  background: var(--bg-dark);
+  color: var(--accent-link);
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+.inner {
+  display: inline-flex;
+  width: max-content;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.1rem 0;
+
+  animation: marquee 20s linear infinite;
+  will-change: transform;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.word {
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.bold {
+  font-weight: 700;
+}
+
+.blue {
+  color: var(--accent-link);
+}
+
+.dark .word {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.star {
+  font-size: 1.5rem;
+  opacity: 0.35;
+  margin-inline: 0.25rem;
+}
+
+.wave {
+  font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .word {
+    font-size: 1.25rem;
+  }
+}

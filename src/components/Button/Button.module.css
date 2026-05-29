@@ -1,0 +1,59 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 210px;
+  height: 49px;
+  padding: 15px 51px;
+  box-sizing: border-box;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  border-radius: 10px;
+  transition: transform 0.15s ease, opacity var(--transition), box-shadow var(--transition);
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.gradient {
+  background: var(--gradient-btn);
+  color: var(--text-white);
+  border: none;
+}
+
+.gradient:hover {
+  box-shadow: 0 8px 32px rgba(59, 130, 246, 0.35);
+}
+
+.outline {
+  background: transparent;
+  color: var(--text-white);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+.outline:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.outlineDark {
+  background: transparent;
+  color: var(--text-dark);
+  border: 1px solid rgba(15, 23, 42, 0.25);
+}
+
+.ghostNav {
+  background: transparent;
+  color: var(--text-white);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  font-size: 0.6875rem;
+}
+
+.full {
+  width: 100%;
+  max-width: 100%;
+}
